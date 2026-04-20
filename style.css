@@ -1,0 +1,100 @@
+/* 🌌 GLOBAL BACKGROUND (outside game area) */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  overflow-x: hidden;
+
+  /* simple galaxy base background */
+  background: radial-gradient(circle at top, #1a1f4a, #05060f 60%, #000);
+}
+
+/* 🌙 Moon */
+.moon {
+  position: fixed;
+  top: 60px;
+  right: 80px;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+
+  background: radial-gradient(circle at 30% 30%, #fff, #cfcfcf, #8a8a8a);
+  box-shadow: 0 0 60px rgba(255,255,255,0.4);
+  z-index: 0;
+}
+
+/* 🏠 Top title: "Luna Studying" */
+.top-bar {
+  text-align: center;
+  padding: 20px;
+  font-size: 22px;
+
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* 📚 Library Books title */
+.library-title {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 24px;
+  letter-spacing: 2px;
+  opacity: 0.9;
+
+  text-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+/* 🌌 MAIN GAME AREA (Lumin container) */
+#games {
+  position: relative;
+
+  margin: 20px auto;
+  padding: 20px;
+
+  max-width: 1100px;
+  min-height: 500px;
+
+  /* 🌌 galaxy panel background */
+  background: radial-gradient(circle at top, #2a2f6a, #0b0f2a 60%, #05060f);
+
+  border-radius: 18px;
+
+  /* ✨ glow */
+  box-shadow: 0 0 25px rgba(120, 150, 255, 0.25);
+
+  /* glass effect */
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  z-index: 1;
+}
+
+/* ✨ subtle stars INSIDE game panel */
+#games::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: radial-gradient(white 1px, transparent 1px);
+  background-size: 40px 40px;
+  opacity: 0.08;
+
+  pointer-events: none;
+}
+
+/* 🎮 optional styling for any game cards Lumin creates */
+.game-card {
+  background: rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 10px;
+
+  transition: 0.2s;
+  backdrop-filter: blur(8px);
+}
+
+.game-card:hover {
+  transform: scale(1.05);
+}

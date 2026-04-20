@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Luna Studying</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 🌙 Moon background -->
+  <div class="moon"></div>
+
+  <!-- 🏠 Title -->
+  <header class="top-bar">
+    <h1>Luna Studying</h1>
+  </header>
+
+  <!-- 📚 Section title -->
+  <h2 class="library-title">Library Books</h2>
+
+  <!-- 🎮 Lumin container -->
+  <main id="games"></main>
+
+  <!-- 🚀 Lumin library -->
+  <script src="https://cdn.jsdelivr.net/gh/luminsdk/script@latest/lumin.min.js"></script>
+
+  <!-- ⚙️ SAFE INIT (only once, never re-runs) -->
+  <script>
+    window.addEventListener("load", () => {
+
+      if (window.__luminInitialized) return;
+      window.__luminInitialized = true;
+
+      Lumin.init({
+        container: "#games",
+        theme: "dark"
+      });
+
+    });
+  </script>
+
+</body>
+</html>
